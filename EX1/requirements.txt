@@ -1,0 +1,9 @@
+
+torch
+transformers
+datasets
+evaluate
+accelerate
+wandb
+scikit-learn
+numpy
